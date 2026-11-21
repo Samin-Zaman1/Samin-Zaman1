@@ -2,7 +2,7 @@
 
 **Software QA Engineer** · Dhaka, Bangladesh
 
-Nearly three years of QA on SaaS products: Playwright automation in TypeScript, REST API testing against OpenAPI specs, regression and UAT, and release sign-off.
+Three years of QA on SaaS products: Playwright automation in TypeScript, REST API testing against OpenAPI specs, regression and UAT, and release sign-off.
 - **UI & API automation:** Playwright, Page Object Model, custom fixtures
 - **API testing:** Postman, Swagger/OpenAPI, Playwright request
 - **Unit & database testing:** Vitest, Jest, Testing Library, PGlite, SQL
