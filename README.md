@@ -24,11 +24,6 @@ Three years of QA on SaaS products: Playwright automation in TypeScript, REST AP
 | **[bangla-medical-hall](https://github.com/Samin-Zaman1/bangla-medical-hall)** | ~300 tests across unit, component, database and E2E layers. CI with CodeQL, post-deploy smoke tests and automatic rollback |
 | **[learners-hub](https://github.com/Samin-Zaman1/learners-hub)** | LMS (NestJS, Next.js, PostgreSQL). Postman collections in a public workspace. A 132-test Playwright API, database and UI suite running in GitHub Actions, plus a fix for a bug that let students grade themselves |
 | **[saucedemo-qa-suite](https://github.com/Samin-Zaman1/saucedemo-qa-suite)** | 38 Playwright UI and API tests with POM and fixtures. 11 defects logged as expected-failure tests. [Live report](https://samin-zaman1.github.io/saucedemo-qa-suite/) |
-
-## Library
-
-| Repo | What it does |
-|---|---|
-| **[recordguard](https://github.com/Samin-Zaman1/recordguard)** | TypeScript library that loads API data with retries and splits it into valid and invalid records, with any Standard Schema validator (Zod, Valibot…). 100% test coverage, and a CI test that installs the built package on Node 22 and 24 |
+| **[playwright-escalation](https://github.com/Samin-Zaman1/playwright-escalation)** | A Playwright framework I'm growing step by step: SauceDemo end to end in Chromium, Firefox and WebKit (POM, fixtures, a saved login) and REST API tests for learners-hub auth and authorization, with secrets kept out of the code and CI on every push |
 
 Portfolio: https://samin-zaman1.github.io/portfolio-samin-zaman/ · Email: [saminzaman7@gmail.com](mailto:saminzaman7@gmail.com)
