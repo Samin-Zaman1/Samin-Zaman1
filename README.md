@@ -25,4 +25,10 @@ Three years of QA on SaaS products: Playwright automation in TypeScript, REST AP
 | **[learners-hub](https://github.com/Samin-Zaman1/learners-hub)** | LMS (NestJS, Next.js, PostgreSQL). Postman collections in a public workspace. A 132-test Playwright API, database and UI suite running in GitHub Actions, plus a fix for a bug that let students grade themselves |
 | **[saucedemo-qa-suite](https://github.com/Samin-Zaman1/saucedemo-qa-suite)** | 38 Playwright UI and API tests with POM and fixtures. 11 defects logged as expected-failure tests. [Live report](https://samin-zaman1.github.io/saucedemo-qa-suite/) |
 
+## Library
+
+| Repo | What it does |
+|---|---|
+| **[recordguard](https://github.com/Samin-Zaman1/recordguard)** | TypeScript library that loads API data with retries and splits it into valid and invalid records, with any Standard Schema validator (Zod, Valibot…). 100% test coverage, and a CI test that installs the built package on Node 22 and 24 |
+
 Portfolio: https://samin-zaman1.github.io/portfolio-samin-zaman/ · Email: [saminzaman7@gmail.com](mailto:saminzaman7@gmail.com)
